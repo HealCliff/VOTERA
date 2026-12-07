@@ -1,8 +1,13 @@
 # VOTERA
 
-Aplikasi kiosk sistem voting untuk demo kampus. Dibangun dengan Expo, expo-router, dan TypeScript.
+Aplikasi kiosk sistem voting untuk pemilihan kampus. Dibangun dengan Expo, expo-router, TypeScript, dan Supabase.
 
-Status saat ini: **Fase 1 selesai, Fase 2 berjalan**. Skema Supabase, RLS, RPC, dan seed sudah ada; repository Supabase sedang diisi. Perangkat RFID menyusul di Fase 3.
+- Halaman download: https://votera.healcliff.my.id
+- Versi web: https://votera.votera.workers.dev
+
+Status saat ini: **Fase 1 selesai, backend Fase 2 berjalan di Supabase**. Skema, RLS, RPC, seed, Auth admin, realtime, dan Edge Function jalur vote sudah ada. Perangkat RFID fisik menyusul di Fase 3.
+
+Dikembangkan oleh [HealCliff](https://github.com/HealCliff).
 
 ## Menjalankan
 

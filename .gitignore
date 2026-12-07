@@ -3,9 +3,14 @@
 # dependencies
 node_modules/
 
-# Cloudflare
+# Cloudflare / Supabase CLI
 .wrangler/
+supabase/.temp/
 site/downloads/*.apk
+*.apk
+*.jks
+*.keystore
+credentials/
 
 # Expo
 .expo/
