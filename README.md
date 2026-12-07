@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/votera-logo.png" alt="Logo VOTERA" width="280" />
+</p>
+
 # VOTERA
 
 Aplikasi kiosk sistem voting untuk pemilihan kampus. Dibangun dengan Expo, expo-router, TypeScript, dan Supabase.
