@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/votera-logo.png" alt="Logo VOTERA" width="280" />
+  <img src="assets/votera-logo-white.png" alt="Logo VOTERA" width="280" />
 </p>
 
 # VOTERA
