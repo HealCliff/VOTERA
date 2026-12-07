@@ -1,6 +1,7 @@
 {
   "cli": {
-    "version": ">= 16.0.0"
+    "version": ">= 16.0.0",
+    "appVersionSource": "local"
   },
   "build": {
     "development": {
@@ -11,6 +12,14 @@
       "distribution": "internal",
       "android": {
         "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_DATA_SOURCE": "supabase",
+        "EXPO_PUBLIC_SUPABASE_URL": "https://kgfdhnxtglvpkyrvsqgs.supabase.co",
+        "EXPO_PUBLIC_SUPABASE_ANON_KEY": "sb_publishable_97hw9t4FNidjauwitXI_-Q_aUf0x0v7",
+        "EXPO_PUBLIC_DEVICE_ID": "KIOSK-01",
+        "EXPO_PUBLIC_DEVICE_SECRET": "votely-kiosk-01-dev-secret",
+        "EXPO_PUBLIC_ALLOW_SIMULATE": "true"
       }
     },
     "production": {
