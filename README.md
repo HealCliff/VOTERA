@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/votera-logo-white.png" alt="Logo VOTERA" width="280" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/votera-logo-dark.png" />
+    <img src="assets/votera-logo-light.png" alt="Logo VOTERA" width="280" />
+  </picture>
 </p>
 
 # VOTERA
