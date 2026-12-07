@@ -159,4 +159,9 @@ Rancangan backend Supabase, validasi kartu di server, token sekali pakai, auth a
 - [x] Admin bisa menambah, mengubah, dan menghapus pemilih serta kandidat. Data yang sudah punya suara dilindungi dari penghapusan.
 - [x] Dashboard pemilih hanya statistik agregat tanpa identitas.
 - [x] Data mock tersimpan di AsyncStorage.
-- [x] Tidak ada import `@supabase/supabase-js`.
+- [x] Tidak ada import `@supabase/supabase-js` (kondisi Fase 1; Fase 2 sudah memakai Supabase).
+
+## Kontributor
+
+- [HealCliff](https://github.com/HealCliff) - pengembang
+- [OpenCode](https://opencode.ai) - AI coding agent
