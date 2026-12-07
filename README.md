@@ -171,4 +171,4 @@ Rancangan backend Supabase, validasi kartu di server, token sekali pakai, auth a
 ## Kontributor
 
 - [HealCliff](https://github.com/HealCliff) - pengembang
-- [OpenCode](https://opencode.ai) - AI coding agent
+
