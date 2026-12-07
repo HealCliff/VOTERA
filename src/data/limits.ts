@@ -1,0 +1,1 @@
+export const MAX_CANDIDATE_PHOTO_CHARS = 300_000;

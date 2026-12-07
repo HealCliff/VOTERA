@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VOTERA — Unduh aplikasi</title>
+    <meta
+      name="description"
+      content="Unduh aplikasi VOTERA, sistem voting kiosk untuk pemilihan kampus."
+    />
+    <meta name="theme-color" content="#0B1F5C" />
+    <meta name="author" content="HealCliff" />
+    <link rel="icon" href="assets/favicon.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <img class="logo" src="assets/votera-logo.png" alt="VOTERA" width="240" />
+        <p class="eyebrow">Sistem voting kampus</p>
+        <h1>Satu kartu, satu suara.</h1>
+        <p class="lead">
+          Aplikasi kiosk untuk pemilihan di kampus. Tap kartu pemilih, pilih kandidat, lalu
+          selesai. Tanpa login pemilih dan tanpa menampilkan identitas di bilik.
+        </p>
+
+        <div class="actions">
+          <a id="apk-button" class="button button-primary" href="#" aria-disabled="true">
+            APK segera tersedia
+          </a>
+          <a id="web-button" class="button button-secondary" href="#" aria-disabled="true">
+            Versi web segera tersedia
+          </a>
+        </div>
+        <p id="release-meta" class="meta"></p>
+      </header>
+
+      <section class="grid" aria-label="Informasi aplikasi">
+        <article class="card">
+          <span class="card-number">01</span>
+          <h2>Untuk pemilih</h2>
+          <p>
+            Tap kartu di kiosk, pilih satu kandidat, lalu kirim. Layar tidak pernah menampilkan
+            nama, NIM, atau UID.
+          </p>
+        </article>
+        <article class="card">
+          <span class="card-number">02</span>
+          <h2>Untuk petugas</h2>
+          <p>
+            Dashboard admin untuk memantau pemilih, mengelola kandidat, dan membuka atau menutup
+            pemilihan.
+          </p>
+        </article>
+        <article class="card">
+          <span class="card-number">03</span>
+          <h2>Data di server</h2>
+          <p>
+            Validasi kartu, token sekali pakai, dan rekap suara diputuskan di server, bukan di
+            perangkat.
+          </p>
+        </article>
+      </section>
+
+      <section class="steps" aria-labelledby="steps-title">
+        <h2 id="steps-title">Cara memasang APK</h2>
+        <ol>
+          <li>Tekan tombol unduh, lalu tunggu berkas APK selesai.</li>
+          <li>Buka berkasnya dan izinkan pemasangan dari sumber ini jika diminta.</li>
+          <li>Setelah terpasang, buka VOTERA dan mulai dari layar tap kartu.</li>
+        </ol>
+        <p class="note">
+          APK hanya untuk Android. Pengguna iPhone bisa memakai versi web setelah tersedia.
+        </p>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-brand">
+          <img src="assets/votera-mark.png" alt="" width="44" height="25" />
+          <span>VOTERA</span>
+        </div>
+        <p class="credit">
+          Dikembangkan oleh
+          <a href="https://github.com/HealCliff" target="_blank" rel="noopener">HealCliff</a>
+        </p>
+      </footer>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
